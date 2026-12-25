@@ -1,4 +1,4 @@
-# 📋✅ Task Manager (Excel)
+# 📋✅ Task Manager
 
 **🇬🇧 English** | [🇫🇷 Français](README.fr.md)
 
