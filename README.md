@@ -1,4 +1,4 @@
-# 📋✅ Task Manager
+# 📋✅ Task Manage
 
 **🇬🇧 English** | [🇫🇷 Français](README.fr.md)
 
