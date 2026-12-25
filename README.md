@@ -1,15 +1,16 @@
-# Task Manager (Excel)
+# 📋✅ Task Manager (Excel)
 
-**English** | [Français](README.fr.md)
+**🇬🇧 English** | [🇫🇷 Français](README.fr.md)
 
 An interactive Excel workbook to structure daily work: one task register, automatic topic and domain detection, overdue and period tracking, and a dashboard that shows at a glance what is done and what remains. Built with formulas only, no macros.
 
 > All data in the workbook is **fictitious** (a generic cybersecurity and compliance workload) and serves only to illustrate the structure.
 
-![Dashboard](screenshots/dashboard.png)
-![Task list](screenshots/task-list.png)
+![Dashboard](dashboard.png)
+![summary](summary.png)
+![Task list](task-list.png)
 
-## Key features
+## 🎯 Key features
 
 - **Single task register** (`LIST TASKS`): one row per task, with status, priority, attribution, completion and due dates, requester, evolution and notes. Capacity: about 1,300 tasks.
 - **Automatic topics**: the topic is read from the text before the colon in the task name (`INTERNAL AUDIT: Review controls`). Tasks without a colon fall under `OTHERS`.
@@ -20,7 +21,7 @@ An interactive Excel workbook to structure daily work: one task register, automa
 - **Dashboard**: 10 key figures and 4 charts (status, tasks by period, top 5 topics, tasks by domain).
 - **Summary matrix**: tasks by domain and priority, with completion rate.
 
-## Workbook structure
+## 🏗️Workbook structure
 
 | Sheet | Purpose |
 |---|---|
@@ -33,7 +34,7 @@ An interactive Excel workbook to structure daily work: one task register, automa
 | `OPTIONS` | Status, priority and domain lists, plus the topic-to-domain mapping |
 | `Description` | In-workbook overview |
 
-## Quick start
+## ▶️ Quick start
 
 1. Open `Task_Manager_Template.xlsx` in Excel 365 or Excel 2021.
 2. In `LIST TASKS`, replace the sample rows with your own tasks. Start each task name with `TOPIC:` to get automatic grouping.
@@ -42,18 +43,22 @@ An interactive Excel workbook to structure daily work: one task register, automa
 5. When you introduce a new topic, open `OPTIONS` and make sure column `K` gives it the right domain (see the note below).
 6. Open `DASHBOARD` and `SUMMARY`: everything updates automatically.
 
-## Good to know
+## ⚠️ Good to know
 
 - **Topic-to-domain mapping**: column `J` of `OPTIONS` lists the topics in order of first appearance and column `K` holds the domain of each one. If you insert a task with a brand-new topic above existing rows, the order in `J` can shift, so check that `K` still lines up.
 - **Dates**: the sample dates are fixed, while overdue and period indicators depend on today's date. Figures on the screenshots are as of 24 December 2026 and will change as time passes.
 
-## Compatibility
+## 🛠️ Stack technique
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+
+## ⚙️ Compatibility
 
 Requires **Excel 365 or Excel 2021** (dynamic arrays and functions such as `XLOOKUP`, `UNIQUE`, `FILTER`, `SORT`, `LET`). Older Excel versions and LibreOffice earlier than 24.8 do not support these functions.
 
-## Author
+## 👤 Author
 
-Nimrod Ndoudi, cybersecurity and IT audit / GRC. Portfolio: https://ndoudinimrod.github.io
+**Nimrod NDOUDI** — [LinkedIn](https://www.linkedin.com/in/nimrod-ndoudi) · [Portfolio](https://ndoudinimrod.github.io/) 
 
 ## License
 
