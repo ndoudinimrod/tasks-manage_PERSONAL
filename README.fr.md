@@ -7,8 +7,9 @@ Classeur Excel interactif pour structurer le travail au quotidien : un registre 
 
 > Toutes les données du classeur sont **fictives** (une charge de travail générique en cybersécurité et conformité) et servent uniquement à illustrer la structure.
 
-![Tableau de bord](screenshots/dashboard.png)
-![Liste des tâches](screenshots/task-list.png)
+![Tableau de bord](dashboard.png)
+![Résumé](summary.png)
+![Liste des tâches](task-list.png)
 
 ## 🎯 Fonctionnalités clés
 
