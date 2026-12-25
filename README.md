@@ -60,6 +60,3 @@ Requires **Excel 365 or Excel 2021** (dynamic arrays and functions such as `XLOO
 
 **Nimrod NDOUDI** — [LinkedIn](https://www.linkedin.com/in/nimrod-ndoudi) · [Portfolio](https://ndoudinimrod.github.io/) 
 
-## License
-
-Add the license of your choice (for example MIT) before publishing.
