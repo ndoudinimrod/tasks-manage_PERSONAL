@@ -61,6 +61,3 @@ Nécessite **Excel 365 ou Excel 2021** (tableaux dynamiques et fonctions comme `
 
 Nimrod Ndoudi, cybersécurité et audit IT / GRC. Portfolio : https://ndoudinimrod.github.io
 
-## Licence
-
-Ajouter la licence de votre choix (par exemple MIT) avant publication.
